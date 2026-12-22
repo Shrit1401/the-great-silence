@@ -6,6 +6,8 @@ February 1958. An old friend calls you to a monastery in the mountains. Then the
 
 ### [▶ Play it here](https://shrit1401.github.io/the-great-silence/)
 
+![The Great Silence](media/title.jpg)
+
 ## What you do
 
 You are the detective. You never speak. You look, you ask, you show what you found, and you decide.
@@ -16,6 +18,11 @@ You are the detective. You never speak. You look, you ask, you show what you fou
 - There is more than one ending, and you can lose.
 
 One play takes about 45 to 60 minutes. The game saves as you go.
+
+| | |
+|---|---|
+| ![Snow in the courtyard](media/courtyard.jpg) | ![The men at supper](media/supper.jpg) |
+| ![The Abbot's room](media/abbot.jpg) | ![The library](media/library.jpg) |
 
 ## Before you start
 
