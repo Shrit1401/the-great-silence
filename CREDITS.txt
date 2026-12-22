@@ -1,0 +1,70 @@
+assets/tex/limestone_*: Poly Haven "medieval_blocks_03" (CC0) https://polyhaven.com/a/medieval_blocks_03
+assets/tex/rubble_*: Poly Haven "old_stone_wall_02" (CC0) https://polyhaven.com/a/old_stone_wall_02
+assets/tex/sandstone_*: Poly Haven "large_sandstone_blocks_01" (CC0) https://polyhaven.com/a/large_sandstone_blocks_01
+assets/tex/trim_*: Poly Haven "grey_plaster_02" (CC0) https://polyhaven.com/a/grey_plaster_02
+assets/tex/plaster_*: Poly Haven "white_rough_plaster" (CC0) https://polyhaven.com/a/white_rough_plaster
+assets/tex/flag_*: Poly Haven "monastery_stone_floor" (CC0) https://polyhaven.com/a/monastery_stone_floor
+assets/tex/slabs_*: Poly Haven "stone_pavers" (CC0) https://polyhaven.com/a/stone_pavers
+assets/tex/oak_*: Poly Haven "dark_wooden_planks" (CC0) https://polyhaven.com/a/dark_wooden_planks
+assets/tex/wood_*: Poly Haven "wood_table_worn" (CC0) https://polyhaven.com/a/wood_table_worn
+assets/tex/oldwood_*: Poly Haven "old_planks_02" (CC0) https://polyhaven.com/a/old_planks_02
+assets/tex/floorwood_*: Poly Haven "old_wood_floor" (CC0) https://polyhaven.com/a/old_wood_floor
+assets/tex/snow_*: Poly Haven "snow_02" (CC0) https://polyhaven.com/a/snow_02
+assets/tex/slate_*: Poly Haven "roof_slates_03" (CC0) https://polyhaven.com/a/roof_slates_03
+assets/tex/linen_*: Poly Haven "rough_linen" (CC0) https://polyhaven.com/a/rough_linen
+assets/tex/wool_*: Poly Haven "poly_wool_herringbone" (CC0) https://polyhaven.com/a/poly_wool_herringbone
+assets/tex/hessian_*: Poly Haven "hessian_230" (CC0) https://polyhaven.com/a/hessian_230
+assets/tex/iron_*: Poly Haven "rust_coarse_01" (CC0) https://polyhaven.com/a/rust_coarse_01
+assets/tex/bark_*: Poly Haven "bark_brown_02" (CC0) https://polyhaven.com/a/bark_brown_02
+assets/tex/bone_*: Poly Haven "clay_plaster" (CC0) https://polyhaven.com/a/clay_plaster
+assets/tex/sheet_*, blanket_*, walnut_*, leather_*: recoloured from linen, wool, wood and iron above (CC0 sources)
+assets/tex/books_*: own work
+Fonts: EB Garamond, Cormorant Garamond, Homemade Apple, Reenie Beanie, Petit Formal Script, Cedarville Cursive, Special Elite (Google Fonts, OFL/Apache 2.0)
+three.js (MIT), n8ao (CC0), postprocessing (Zlib). The full licence texts of the libraries and fonts are in the folder licenses.
+AUDIO voices, choir: Kokoro-82M by hexgrad (Apache 2.0), blended voices, processed; huggingface.co/hexgrad/Kokoro-82M
+AUDIO score: original composition; instrument samples from VSCO 2 Community Edition by Versilian Studios / Sam Gossner (CC0); github.com/sgossner/VSCO-2-CE
+AUDIO sfx: "50 RPG sound effects" by Kenney (CC0); opengameart.org/content/50-rpg-sound-effects
+AUDIO sfx: "100 CC0 SFX", "100 CC0 SFX #2", "100 CC0 metal and wood SFX", "80 CC0 RPG SFX" (CC0); opengameart.org/content/100-cc0-sfx, /100-cc0-sfx-2, /100-cc0-metal-and-wood-sfx, /80-cc0-rpg-sfx
+AUDIO sfx: "Door open, door close set" by qubodup (CC0); opengameart.org/content/door-open-door-close-set
+AUDIO sfx: "Different steps on wood, stone, leaves, gravel and mud" (CC0); opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud
+AUDIO sfx: "Walking on snow sound", "10 book page flips", "Heartbeat single sound", "Ticking clock" (all CC0); opengameart.org/content/walking-on-snow-sound, /10-book-page-flips, /heartbeat-single-sound, /ticking-clock-0
+AUDIO ambience: "Storm Arwen 2022", "Fireplace sound loop", "Dripping water loop" (all CC0); opengameart.org/content/storm-arwen-2022, /fireplace-sound-loop, /dripping-water-loop
+AUDIO sfx: "Open squeaky door 4", "Close squeaky door", "Open drawer 4", "Water tap 2" by Gravity Sound (CC BY 4.0, creativecommons.org/licenses/by/4.0), pitched, filtered and mixed; commons.wikimedia.org
+chars: body mesh, morph targets, rig and weights from MPFB 2.0.18 / MakeHuman base mesh hm08 (CC0 assets; add-on GPL-3, used only as a build tool) - https://static.makehumancommunity.org/mpfb.html
+chars: skins, eyes, eyebrows, eyelashes, teeth, tongue, hair from "MakeHuman system assets" pack (CC0) - https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+chars: face expression shapes from MakeHuman "faceunits01" and "visemes01" packs (CC0) - https://static.makehumancommunity.org/assets/assetpacks/faceunits01.html , https://static.makehumancommunity.org/assets/assetpacks/visemes01.html
+chars: habits, sandals, glasses, wool/skin detail maps, wounds and all animation clips generated procedurally (own work)
+Room props: Poly Haven model "ArmChair_01" (CC0) https://polyhaven.com/a/ArmChair_01
+Room props: Poly Haven model "WoodenChair_01" (CC0) https://polyhaven.com/a/WoodenChair_01
+Room props: Poly Haven model "WoodenTable_01" (CC0) https://polyhaven.com/a/WoodenTable_01
+Room props: Poly Haven model "barrel_stove" (CC0) https://polyhaven.com/a/barrel_stove
+Room props: Poly Haven model "book_encyclopedia_set_01" (CC0) https://polyhaven.com/a/book_encyclopedia_set_01
+Room props: Poly Haven model "brass_candleholders" (CC0) https://polyhaven.com/a/brass_candleholders
+Room props: Poly Haven model "brass_goblets" (CC0) https://polyhaven.com/a/brass_goblets
+Room props: Poly Haven model "brass_pot_01" (CC0) https://polyhaven.com/a/brass_pot_01
+Room props: Poly Haven model "chess_set" (CC0) https://polyhaven.com/a/chess_set
+Room props: Poly Haven model "dining_chair_02" (CC0) https://polyhaven.com/a/dining_chair_02
+Room props: Poly Haven model "dry_branches_medium_01" (CC0) https://polyhaven.com/a/dry_branches_medium_01
+Room props: Poly Haven model "fancy_picture_frame_01" (CC0) https://polyhaven.com/a/fancy_picture_frame_01
+Room props: Poly Haven model "gothic_statue" (CC0) https://polyhaven.com/a/gothic_statue
+Room props: Poly Haven model "hanging_picture_frame_01" (CC0) https://polyhaven.com/a/hanging_picture_frame_01
+Room props: Poly Haven model "jug_01" (CC0) https://polyhaven.com/a/jug_01
+Room props: Poly Haven model "magnifying_glass_01" (CC0) https://polyhaven.com/a/magnifying_glass_01
+Room props: Poly Haven model "mantel_clock_01" (CC0) https://polyhaven.com/a/mantel_clock_01
+Room props: Poly Haven model "marble_bust_01" (CC0) https://polyhaven.com/a/marble_bust_01
+Room props: Poly Haven model "metal_jug" (CC0) https://polyhaven.com/a/metal_jug
+Room props: Poly Haven model "old_bed_frame" (CC0) https://polyhaven.com/a/old_bed_frame
+Room props: Poly Haven model "painted_wooden_chair_02" (CC0) https://polyhaven.com/a/painted_wooden_chair_02
+Room props: Poly Haven model "postcard_set_01" (CC0) https://polyhaven.com/a/postcard_set_01
+Room props: Poly Haven model "pot_enamel_01" (CC0) https://polyhaven.com/a/pot_enamel_01
+Room props: Poly Haven model "round_spectacles" (CC0) https://polyhaven.com/a/round_spectacles
+Room props: Poly Haven model "vintage_grandfather_clock_01" (CC0) https://polyhaven.com/a/vintage_grandfather_clock_01
+Room props: Poly Haven model "vintage_oil_lamp" (CC0) https://polyhaven.com/a/vintage_oil_lamp
+Room props: Poly Haven model "vintage_suitcase" (CC0) https://polyhaven.com/a/vintage_suitcase
+Room props: Poly Haven model "wicker_basket_01" (CC0) https://polyhaven.com/a/wicker_basket_01
+Room props: Poly Haven model "wine_bottles_01" (CC0) https://polyhaven.com/a/wine_bottles_01
+Room props: Poly Haven model "wooden_bowl_01" (CC0) https://polyhaven.com/a/wooden_bowl_01
+Room props: Poly Haven model "wooden_bucket_01" (CC0) https://polyhaven.com/a/wooden_bucket_01
+Room props: Poly Haven model "wooden_candlestick" (CC0) https://polyhaven.com/a/wooden_candlestick
+Room props: Poly Haven model "wooden_ladder_02" (CC0) https://polyhaven.com/a/wooden_ladder_02
+Room props: Poly Haven model "wooden_stool_01" (CC0) https://polyhaven.com/a/wooden_stool_01

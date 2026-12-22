@@ -1,0 +1,37 @@
+# Only the game itself is shared. Everything else in this folder stays on this computer.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CREDITS.txt
+!/index.html
+!/game.js
+!/server.mjs
+!/Play The Great Silence.command
+!/Play The Great Silence.bat
+!/licenses/
+!/media/
+!/src/
+!/build/
+!/assets/
+# work in progress and files of the old story
+/assets/chars_v3/
+/assets/rooms_v2/
+/assets/rooms_try/
+/assets/props/
+/assets/audio/v/
+/assets/audio/lips.json
+/assets/chars/anims.glb
+/assets/tex/ashlar2_*
+/assets/tex/dressed2_*
+/assets/tex/flag2_*
+/assets/tex/flag2w_*
+/assets/tex/flagstone_*
+/assets/tex/grey2_*
+/assets/tex/limewash_*
+/assets/tex/limewash2_*
+/assets/tex/mortar2_*
+/assets/tex/oak2_*
+/assets/tex/rock_*
+.DS_Store
+node_modules/
